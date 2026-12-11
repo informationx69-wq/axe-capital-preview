@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+Disallow: /404.html
+
+User-agent: Yandex
+Allow: /
+
+Sitemap: https://axecapital.kz/sitemap.xml
