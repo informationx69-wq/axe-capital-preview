@@ -210,7 +210,7 @@ html.lock .hdr{-webkit-backdrop-filter:none!important;backdrop-filter:none!impor
 .dir-cta .cta-in b{font-size:clamp(18px,1.6vw,22px);font-weight:600;letter-spacing:-.01em}
 .dir-cta .cta-in span{font-size:14px;line-height:1.4;color:rgba(255,255,255,.9);max-width:22ch}
 @media(max-width:420px){.dir-cta .cta-in{gap:6px;padding:10px}.dir-cta .cta-in svg{width:34px;height:34px}.dir-cta .cta-in b{font-size:16px}.dir-cta .cta-in span{font-size:12.5px}}
-@media(max-width:420px){.dir .cap{font-size:14px;min-height:64px;padding:10px}}
+@media(max-width:420px){.dir .cap{font-size:12.5px;letter-spacing:.02em;min-height:64px;padding:10px 8px;overflow-wrap:anywhere}.stat b{font-size:clamp(26px,7.8vw,34px)}}
 
 /* земляные работы */
 .earth-top{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid var(--line2);border-bottom:1px solid var(--line2);margin-bottom:clamp(32px,4vw,56px)}
