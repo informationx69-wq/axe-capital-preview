@@ -383,6 +383,8 @@ html.lock .hdr{-webkit-backdrop-filter:none!important;backdrop-filter:none!impor
 .pgal button{padding:0;border:0;background:var(--stone);cursor:zoom-in;aspect-ratio:4/3;overflow:hidden}
 .pgal img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
 .pgal button:hover img{transform:scale(1.04)}
+.pvid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,240px),320px));gap:12px}
+.pvid video{display:block;width:100%;height:auto;background:#000}
 @media(max-width:860px){.pinfo{grid-template-columns:1fr}.pinfo-card{position:static}.pgal{grid-template-columns:1fr 1fr}}
 .pnav{display:grid;grid-template-columns:1fr 1fr;gap:16px;border-top:1px solid var(--line);padding-top:24px}
 .pnav a{display:grid;gap:4px;padding:16px 0}
