@@ -573,7 +573,7 @@ html:has(dialog[open]){overflow:hidden}
 @media(max-width:700px){.kz-night text{font-size:15px;stroke-width:4px}.kz-night .hq text{font-size:17px}}
 @media(prefers-reduced-motion:reduce){.kz-night .city{opacity:1}.kz-night .arc{stroke-dashoffset:0}.kz-night .spark{display:none}}
 .kz-night .geo{display:flex}
-.clients{grid-template-columns:repeat(auto-fit,minmax(210px,1fr))!important}
+/* заказчиков 4: сетка 4 / 2×2 (≤1000px) / 1 (≤560px) — правила выше */
 /* две лицензии — по центру, крупнее */
 .lics{grid-template-columns:repeat(2,minmax(0,380px));justify-content:center}
 @media(max-width:640px){.lics{grid-template-columns:1fr}}
